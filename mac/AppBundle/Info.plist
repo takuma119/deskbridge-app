@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>DeskBridgeMac</string>
+	<!-- Bundle ID は固定。画面収録 TCC 許可が Bundle ID と署名に紐付くため、
+	     変更すると許可が外れる (AGENTS.md)。変更する場合は DESIGN.md の
+	     決定ログへ理由を記録すること。 -->
+	<key>CFBundleIdentifier</key>
+	<string>local.deskbridge.mac-agent</string>
+	<key>CFBundleName</key>
+	<string>DeskBridgeMac</string>
+	<key>CFBundleDisplayName</key>
+	<string>DeskBridge</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<!-- メニューバー常駐 (Dock に出さない) -->
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>DeskBridge は、LAN 内の Windows PC へこの Mac の画面を配信するために画面をキャプチャします。</string>
+	<!-- LAN 内の Windows からの接続待受・発見応答に必要 -->
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>DeskBridge は、LAN 内の Windows PC からの接続を受け付けて画面を配信します。</string>
+	<!-- Bonjour/mDNS 発見: Windows 側がこのサービス種別を探索する -->
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_deskbridge._tcp</string>
+	</array>
+</dict>
+</plist>

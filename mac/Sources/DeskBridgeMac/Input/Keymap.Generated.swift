@@ -1,0 +1,222 @@
+// 自動生成ファイル。手で編集しないこと。
+// 正本: protocol/keymap.json / 生成: tools/keymap-gen/generate.py
+
+/// HID Usage (Page 0x07) -> macOS CGKeyCode の対応表 (US配列)。
+enum Keymap {
+    /// HID Usage -> CGKeyCode。対応キーがない HID は含まれない。
+    static let macKeyCodeByHid: [UInt16: UInt16] = [
+        0x04: 0x00,  // KeyA
+        0x05: 0x0B,  // KeyB
+        0x06: 0x08,  // KeyC
+        0x07: 0x02,  // KeyD
+        0x08: 0x0E,  // KeyE
+        0x09: 0x03,  // KeyF
+        0x0A: 0x05,  // KeyG
+        0x0B: 0x04,  // KeyH
+        0x0C: 0x22,  // KeyI
+        0x0D: 0x26,  // KeyJ
+        0x0E: 0x28,  // KeyK
+        0x0F: 0x25,  // KeyL
+        0x10: 0x2E,  // KeyM
+        0x11: 0x2D,  // KeyN
+        0x12: 0x1F,  // KeyO
+        0x13: 0x23,  // KeyP
+        0x14: 0x0C,  // KeyQ
+        0x15: 0x0F,  // KeyR
+        0x16: 0x01,  // KeyS
+        0x17: 0x11,  // KeyT
+        0x18: 0x20,  // KeyU
+        0x19: 0x09,  // KeyV
+        0x1A: 0x0D,  // KeyW
+        0x1B: 0x07,  // KeyX
+        0x1C: 0x10,  // KeyY
+        0x1D: 0x06,  // KeyZ
+        0x1E: 0x12,  // Digit1
+        0x1F: 0x13,  // Digit2
+        0x20: 0x14,  // Digit3
+        0x21: 0x15,  // Digit4
+        0x22: 0x17,  // Digit5
+        0x23: 0x16,  // Digit6
+        0x24: 0x1A,  // Digit7
+        0x25: 0x1C,  // Digit8
+        0x26: 0x19,  // Digit9
+        0x27: 0x1D,  // Digit0
+        0x28: 0x24,  // Enter
+        0x29: 0x35,  // Escape
+        0x2A: 0x33,  // Backspace
+        0x2B: 0x30,  // Tab
+        0x2C: 0x31,  // Space
+        0x2D: 0x1B,  // Minus
+        0x2E: 0x18,  // Equal
+        0x2F: 0x21,  // BracketLeft
+        0x30: 0x1E,  // BracketRight
+        0x31: 0x2A,  // Backslash
+        0x33: 0x29,  // Semicolon
+        0x34: 0x27,  // Quote
+        0x35: 0x32,  // Backquote
+        0x36: 0x2B,  // Comma
+        0x37: 0x2F,  // Period
+        0x38: 0x2C,  // Slash
+        0x39: 0x39,  // CapsLock
+        0x3A: 0x7A,  // F1
+        0x3B: 0x78,  // F2
+        0x3C: 0x63,  // F3
+        0x3D: 0x76,  // F4
+        0x3E: 0x60,  // F5
+        0x3F: 0x61,  // F6
+        0x40: 0x62,  // F7
+        0x41: 0x64,  // F8
+        0x42: 0x65,  // F9
+        0x43: 0x6D,  // F10
+        0x44: 0x67,  // F11
+        0x45: 0x6F,  // F12
+        0x46: 0x69,  // PrintScreen
+        0x47: 0x6B,  // ScrollLock
+        0x48: 0x71,  // Pause
+        0x49: 0x72,  // Insert
+        0x4A: 0x73,  // Home
+        0x4B: 0x74,  // PageUp
+        0x4C: 0x75,  // Delete
+        0x4D: 0x77,  // End
+        0x4E: 0x79,  // PageDown
+        0x4F: 0x7C,  // ArrowRight
+        0x50: 0x7B,  // ArrowLeft
+        0x51: 0x7D,  // ArrowDown
+        0x52: 0x7E,  // ArrowUp
+        0x53: 0x47,  // NumLock
+        0x54: 0x4B,  // NumpadDivide
+        0x55: 0x43,  // NumpadMultiply
+        0x56: 0x4E,  // NumpadSubtract
+        0x57: 0x45,  // NumpadAdd
+        0x58: 0x4C,  // NumpadEnter
+        0x59: 0x53,  // Numpad1
+        0x5A: 0x54,  // Numpad2
+        0x5B: 0x55,  // Numpad3
+        0x5C: 0x56,  // Numpad4
+        0x5D: 0x57,  // Numpad5
+        0x5E: 0x58,  // Numpad6
+        0x5F: 0x59,  // Numpad7
+        0x60: 0x5B,  // Numpad8
+        0x61: 0x5C,  // Numpad9
+        0x62: 0x52,  // Numpad0
+        0x63: 0x41,  // NumpadDecimal
+        0x67: 0x51,  // NumpadEqual
+        0xE0: 0x3B,  // ControlLeft
+        0xE1: 0x38,  // ShiftLeft
+        0xE2: 0x3A,  // AltLeft
+        0xE3: 0x37,  // MetaLeft
+        0xE4: 0x3E,  // ControlRight
+        0xE5: 0x3C,  // ShiftRight
+        0xE6: 0x3D,  // AltRight
+        0xE7: 0x36,  // MetaRight
+    ]
+
+    /// HID Usage -> キー名 (ログ用)。
+    static let nameByHid: [UInt16: String] = [
+        0x04: "KeyA",
+        0x05: "KeyB",
+        0x06: "KeyC",
+        0x07: "KeyD",
+        0x08: "KeyE",
+        0x09: "KeyF",
+        0x0A: "KeyG",
+        0x0B: "KeyH",
+        0x0C: "KeyI",
+        0x0D: "KeyJ",
+        0x0E: "KeyK",
+        0x0F: "KeyL",
+        0x10: "KeyM",
+        0x11: "KeyN",
+        0x12: "KeyO",
+        0x13: "KeyP",
+        0x14: "KeyQ",
+        0x15: "KeyR",
+        0x16: "KeyS",
+        0x17: "KeyT",
+        0x18: "KeyU",
+        0x19: "KeyV",
+        0x1A: "KeyW",
+        0x1B: "KeyX",
+        0x1C: "KeyY",
+        0x1D: "KeyZ",
+        0x1E: "Digit1",
+        0x1F: "Digit2",
+        0x20: "Digit3",
+        0x21: "Digit4",
+        0x22: "Digit5",
+        0x23: "Digit6",
+        0x24: "Digit7",
+        0x25: "Digit8",
+        0x26: "Digit9",
+        0x27: "Digit0",
+        0x28: "Enter",
+        0x29: "Escape",
+        0x2A: "Backspace",
+        0x2B: "Tab",
+        0x2C: "Space",
+        0x2D: "Minus",
+        0x2E: "Equal",
+        0x2F: "BracketLeft",
+        0x30: "BracketRight",
+        0x31: "Backslash",
+        0x33: "Semicolon",
+        0x34: "Quote",
+        0x35: "Backquote",
+        0x36: "Comma",
+        0x37: "Period",
+        0x38: "Slash",
+        0x39: "CapsLock",
+        0x3A: "F1",
+        0x3B: "F2",
+        0x3C: "F3",
+        0x3D: "F4",
+        0x3E: "F5",
+        0x3F: "F6",
+        0x40: "F7",
+        0x41: "F8",
+        0x42: "F9",
+        0x43: "F10",
+        0x44: "F11",
+        0x45: "F12",
+        0x46: "PrintScreen",
+        0x47: "ScrollLock",
+        0x48: "Pause",
+        0x49: "Insert",
+        0x4A: "Home",
+        0x4B: "PageUp",
+        0x4C: "Delete",
+        0x4D: "End",
+        0x4E: "PageDown",
+        0x4F: "ArrowRight",
+        0x50: "ArrowLeft",
+        0x51: "ArrowDown",
+        0x52: "ArrowUp",
+        0x53: "NumLock",
+        0x54: "NumpadDivide",
+        0x55: "NumpadMultiply",
+        0x56: "NumpadSubtract",
+        0x57: "NumpadAdd",
+        0x58: "NumpadEnter",
+        0x59: "Numpad1",
+        0x5A: "Numpad2",
+        0x5B: "Numpad3",
+        0x5C: "Numpad4",
+        0x5D: "Numpad5",
+        0x5E: "Numpad6",
+        0x5F: "Numpad7",
+        0x60: "Numpad8",
+        0x61: "Numpad9",
+        0x62: "Numpad0",
+        0x63: "NumpadDecimal",
+        0x65: "Application",
+        0x67: "NumpadEqual",
+        0xE0: "ControlLeft",
+        0xE1: "ShiftLeft",
+        0xE2: "AltLeft",
+        0xE3: "MetaLeft",
+        0xE4: "ControlRight",
+        0xE5: "ShiftRight",
+        0xE6: "AltRight",
+        0xE7: "MetaRight",
+    ]
+}

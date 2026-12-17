@@ -1,0 +1,31 @@
+[
+  {
+    "name": "begin-text",
+    "input": {
+      "transferId": 1,
+      "kind": 1,
+      "fileCount": 0,
+      "totalSize": 5
+    },
+    "hex": "20000100010000000100000500000000000000"
+  },
+  {
+    "name": "file-begin",
+    "input": {
+      "transferId": 2,
+      "index": 0,
+      "size": 3,
+      "name": "a.txt"
+    },
+    "hex": "2100010002000000000003000000000000000500612e747874"
+  },
+  {
+    "name": "chunk",
+    "input": {
+      "transferId": 2,
+      "seq": 0,
+      "dataHex": "010203"
+    },
+    "hex": "220001000200000000000000010203"
+  }
+]

@@ -1,0 +1,3 @@
+# libdatachannel 公式プリビルド（取得手順は README.md）。リポジトリに入れない
+native/*.dll
+native/*.lib

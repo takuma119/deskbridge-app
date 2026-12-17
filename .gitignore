@@ -1,0 +1,27 @@
+# macOS / Xcode
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+
+# スパイク生データ（結果表と要約CSVのみ残す）
+*.h264
+*.mp4
+spikes/results/raw/
+
+# 外部依存のビルド成果物
+third_party/build/
+
+# エディタ
+.idea/
+.vscode/*
+!.vscode/extensions.json

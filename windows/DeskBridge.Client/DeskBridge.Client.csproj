@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>DeskBridge.Client</RootNamespace>
+    <!-- datachannel.dll は x64 プリビルドを使うため x64 に固定する -->
+    <PlatformTarget>x64</PlatformTarget>
+    <!-- Linux上のVMでもコンパイル確認できるようにする -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DeskBridge.Core\DeskBridge.Core.csproj" />
+    <PackageReference Include="Vortice.MediaFoundation" Version="3.9.0" />
+    <PackageReference Include="Vortice.Direct3D11" Version="3.9.0" />
+    <!-- Opusデコード（純マネージド。ネイティブDLL追加を避ける） -->
+    <PackageReference Include="Concentus" Version="2.2.2" />
+  </ItemGroup>
+
+  <!--
+    libdatachannel 公式プリビルド datachannel.dll の同梱。
+    DLL自体はリポジトリに入れない（windows/.gitignore 参照）。
+    取得手順は windows/README.md。配置先は windows/native/datachannel.dll。
+    開発機ではスパイクDで配置済みのDLLがあればそれをフォールバックとして使う。
+  -->
+  <PropertyGroup>
+    <DataChannelDll>$(MSBuildProjectDirectory)\..\native\datachannel.dll</DataChannelDll>
+  </PropertyGroup>
+  <PropertyGroup Condition="!Exists('$(DataChannelDll)') And Exists('$(MSBuildProjectDirectory)\..\..\spikes\libdatachannel\win\bin\Release\net8.0\datachannel.dll')">
+    <DataChannelDll>$(MSBuildProjectDirectory)\..\..\spikes\libdatachannel\win\bin\Release\net8.0\datachannel.dll</DataChannelDll>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(DataChannelDll)')">
+    <None Include="$(DataChannelDll)" Link="datachannel.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="WarnMissingDataChannelDll" BeforeTargets="Build" Condition="!Exists('$(DataChannelDll)')">
+    <Warning Text="datachannel.dll が見つかりません。windows/README.md の手順で windows/native/datachannel.dll に配置してください（ビルドは続行しますが実行時に必要です）。" />
+  </Target>
+</Project>

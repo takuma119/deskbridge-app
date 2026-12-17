@@ -1,0 +1,4 @@
+module CLibDataChannel {
+    header "include/rtc.h"
+    export *
+}

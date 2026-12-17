@@ -1,0 +1,754 @@
+{
+  "_comment": "HID Usage (Page 0x07) を正規形とするキー対応表の正本。v1はUS配列のみ (104キー相当 + NumpadEqual)。windowsScancodeはSet 1、windowsExtended=trueはE0プレフィックス付き。macKeyCodeはCGKeyCode。nullはその側に対応がないキー。tools/keymap-gen/generate.py で Swift/C# 対応表を生成する (手書き二重管理禁止)。",
+  "version": 1,
+  "profile": "us",
+  "keys": [
+    {
+      "hid": "0x04",
+      "name": "KeyA",
+      "windowsScancode": "0x1E",
+      "windowsExtended": false,
+      "macKeyCode": "0x00"
+    },
+    {
+      "hid": "0x05",
+      "name": "KeyB",
+      "windowsScancode": "0x30",
+      "windowsExtended": false,
+      "macKeyCode": "0x0B"
+    },
+    {
+      "hid": "0x06",
+      "name": "KeyC",
+      "windowsScancode": "0x2E",
+      "windowsExtended": false,
+      "macKeyCode": "0x08"
+    },
+    {
+      "hid": "0x07",
+      "name": "KeyD",
+      "windowsScancode": "0x20",
+      "windowsExtended": false,
+      "macKeyCode": "0x02"
+    },
+    {
+      "hid": "0x08",
+      "name": "KeyE",
+      "windowsScancode": "0x12",
+      "windowsExtended": false,
+      "macKeyCode": "0x0E"
+    },
+    {
+      "hid": "0x09",
+      "name": "KeyF",
+      "windowsScancode": "0x21",
+      "windowsExtended": false,
+      "macKeyCode": "0x03"
+    },
+    {
+      "hid": "0x0A",
+      "name": "KeyG",
+      "windowsScancode": "0x22",
+      "windowsExtended": false,
+      "macKeyCode": "0x05"
+    },
+    {
+      "hid": "0x0B",
+      "name": "KeyH",
+      "windowsScancode": "0x23",
+      "windowsExtended": false,
+      "macKeyCode": "0x04"
+    },
+    {
+      "hid": "0x0C",
+      "name": "KeyI",
+      "windowsScancode": "0x17",
+      "windowsExtended": false,
+      "macKeyCode": "0x22"
+    },
+    {
+      "hid": "0x0D",
+      "name": "KeyJ",
+      "windowsScancode": "0x24",
+      "windowsExtended": false,
+      "macKeyCode": "0x26"
+    },
+    {
+      "hid": "0x0E",
+      "name": "KeyK",
+      "windowsScancode": "0x25",
+      "windowsExtended": false,
+      "macKeyCode": "0x28"
+    },
+    {
+      "hid": "0x0F",
+      "name": "KeyL",
+      "windowsScancode": "0x26",
+      "windowsExtended": false,
+      "macKeyCode": "0x25"
+    },
+    {
+      "hid": "0x10",
+      "name": "KeyM",
+      "windowsScancode": "0x32",
+      "windowsExtended": false,
+      "macKeyCode": "0x2E"
+    },
+    {
+      "hid": "0x11",
+      "name": "KeyN",
+      "windowsScancode": "0x31",
+      "windowsExtended": false,
+      "macKeyCode": "0x2D"
+    },
+    {
+      "hid": "0x12",
+      "name": "KeyO",
+      "windowsScancode": "0x18",
+      "windowsExtended": false,
+      "macKeyCode": "0x1F"
+    },
+    {
+      "hid": "0x13",
+      "name": "KeyP",
+      "windowsScancode": "0x19",
+      "windowsExtended": false,
+      "macKeyCode": "0x23"
+    },
+    {
+      "hid": "0x14",
+      "name": "KeyQ",
+      "windowsScancode": "0x10",
+      "windowsExtended": false,
+      "macKeyCode": "0x0C"
+    },
+    {
+      "hid": "0x15",
+      "name": "KeyR",
+      "windowsScancode": "0x13",
+      "windowsExtended": false,
+      "macKeyCode": "0x0F"
+    },
+    {
+      "hid": "0x16",
+      "name": "KeyS",
+      "windowsScancode": "0x1F",
+      "windowsExtended": false,
+      "macKeyCode": "0x01"
+    },
+    {
+      "hid": "0x17",
+      "name": "KeyT",
+      "windowsScancode": "0x14",
+      "windowsExtended": false,
+      "macKeyCode": "0x11"
+    },
+    {
+      "hid": "0x18",
+      "name": "KeyU",
+      "windowsScancode": "0x16",
+      "windowsExtended": false,
+      "macKeyCode": "0x20"
+    },
+    {
+      "hid": "0x19",
+      "name": "KeyV",
+      "windowsScancode": "0x2F",
+      "windowsExtended": false,
+      "macKeyCode": "0x09"
+    },
+    {
+      "hid": "0x1A",
+      "name": "KeyW",
+      "windowsScancode": "0x11",
+      "windowsExtended": false,
+      "macKeyCode": "0x0D"
+    },
+    {
+      "hid": "0x1B",
+      "name": "KeyX",
+      "windowsScancode": "0x2D",
+      "windowsExtended": false,
+      "macKeyCode": "0x07"
+    },
+    {
+      "hid": "0x1C",
+      "name": "KeyY",
+      "windowsScancode": "0x15",
+      "windowsExtended": false,
+      "macKeyCode": "0x10"
+    },
+    {
+      "hid": "0x1D",
+      "name": "KeyZ",
+      "windowsScancode": "0x2C",
+      "windowsExtended": false,
+      "macKeyCode": "0x06"
+    },
+    {
+      "hid": "0x1E",
+      "name": "Digit1",
+      "windowsScancode": "0x02",
+      "windowsExtended": false,
+      "macKeyCode": "0x12"
+    },
+    {
+      "hid": "0x1F",
+      "name": "Digit2",
+      "windowsScancode": "0x03",
+      "windowsExtended": false,
+      "macKeyCode": "0x13"
+    },
+    {
+      "hid": "0x20",
+      "name": "Digit3",
+      "windowsScancode": "0x04",
+      "windowsExtended": false,
+      "macKeyCode": "0x14"
+    },
+    {
+      "hid": "0x21",
+      "name": "Digit4",
+      "windowsScancode": "0x05",
+      "windowsExtended": false,
+      "macKeyCode": "0x15"
+    },
+    {
+      "hid": "0x22",
+      "name": "Digit5",
+      "windowsScancode": "0x06",
+      "windowsExtended": false,
+      "macKeyCode": "0x17"
+    },
+    {
+      "hid": "0x23",
+      "name": "Digit6",
+      "windowsScancode": "0x07",
+      "windowsExtended": false,
+      "macKeyCode": "0x16"
+    },
+    {
+      "hid": "0x24",
+      "name": "Digit7",
+      "windowsScancode": "0x08",
+      "windowsExtended": false,
+      "macKeyCode": "0x1A"
+    },
+    {
+      "hid": "0x25",
+      "name": "Digit8",
+      "windowsScancode": "0x09",
+      "windowsExtended": false,
+      "macKeyCode": "0x1C"
+    },
+    {
+      "hid": "0x26",
+      "name": "Digit9",
+      "windowsScancode": "0x0A",
+      "windowsExtended": false,
+      "macKeyCode": "0x19"
+    },
+    {
+      "hid": "0x27",
+      "name": "Digit0",
+      "windowsScancode": "0x0B",
+      "windowsExtended": false,
+      "macKeyCode": "0x1D"
+    },
+    {
+      "hid": "0x28",
+      "name": "Enter",
+      "windowsScancode": "0x1C",
+      "windowsExtended": false,
+      "macKeyCode": "0x24"
+    },
+    {
+      "hid": "0x29",
+      "name": "Escape",
+      "windowsScancode": "0x01",
+      "windowsExtended": false,
+      "macKeyCode": "0x35"
+    },
+    {
+      "hid": "0x2A",
+      "name": "Backspace",
+      "windowsScancode": "0x0E",
+      "windowsExtended": false,
+      "macKeyCode": "0x33"
+    },
+    {
+      "hid": "0x2B",
+      "name": "Tab",
+      "windowsScancode": "0x0F",
+      "windowsExtended": false,
+      "macKeyCode": "0x30"
+    },
+    {
+      "hid": "0x2C",
+      "name": "Space",
+      "windowsScancode": "0x39",
+      "windowsExtended": false,
+      "macKeyCode": "0x31"
+    },
+    {
+      "hid": "0x2D",
+      "name": "Minus",
+      "windowsScancode": "0x0C",
+      "windowsExtended": false,
+      "macKeyCode": "0x1B"
+    },
+    {
+      "hid": "0x2E",
+      "name": "Equal",
+      "windowsScancode": "0x0D",
+      "windowsExtended": false,
+      "macKeyCode": "0x18"
+    },
+    {
+      "hid": "0x2F",
+      "name": "BracketLeft",
+      "windowsScancode": "0x1A",
+      "windowsExtended": false,
+      "macKeyCode": "0x21"
+    },
+    {
+      "hid": "0x30",
+      "name": "BracketRight",
+      "windowsScancode": "0x1B",
+      "windowsExtended": false,
+      "macKeyCode": "0x1E"
+    },
+    {
+      "hid": "0x31",
+      "name": "Backslash",
+      "windowsScancode": "0x2B",
+      "windowsExtended": false,
+      "macKeyCode": "0x2A"
+    },
+    {
+      "hid": "0x33",
+      "name": "Semicolon",
+      "windowsScancode": "0x27",
+      "windowsExtended": false,
+      "macKeyCode": "0x29"
+    },
+    {
+      "hid": "0x34",
+      "name": "Quote",
+      "windowsScancode": "0x28",
+      "windowsExtended": false,
+      "macKeyCode": "0x27"
+    },
+    {
+      "hid": "0x35",
+      "name": "Backquote",
+      "windowsScancode": "0x29",
+      "windowsExtended": false,
+      "macKeyCode": "0x32"
+    },
+    {
+      "hid": "0x36",
+      "name": "Comma",
+      "windowsScancode": "0x33",
+      "windowsExtended": false,
+      "macKeyCode": "0x2B"
+    },
+    {
+      "hid": "0x37",
+      "name": "Period",
+      "windowsScancode": "0x34",
+      "windowsExtended": false,
+      "macKeyCode": "0x2F"
+    },
+    {
+      "hid": "0x38",
+      "name": "Slash",
+      "windowsScancode": "0x35",
+      "windowsExtended": false,
+      "macKeyCode": "0x2C"
+    },
+    {
+      "hid": "0x39",
+      "name": "CapsLock",
+      "windowsScancode": "0x3A",
+      "windowsExtended": false,
+      "macKeyCode": "0x39",
+      "note": "通常キーとして送りMac側状態に任せる (DESIGN 4.1)"
+    },
+    {
+      "hid": "0x3A",
+      "name": "F1",
+      "windowsScancode": "0x3B",
+      "windowsExtended": false,
+      "macKeyCode": "0x7A"
+    },
+    {
+      "hid": "0x3B",
+      "name": "F2",
+      "windowsScancode": "0x3C",
+      "windowsExtended": false,
+      "macKeyCode": "0x78"
+    },
+    {
+      "hid": "0x3C",
+      "name": "F3",
+      "windowsScancode": "0x3D",
+      "windowsExtended": false,
+      "macKeyCode": "0x63"
+    },
+    {
+      "hid": "0x3D",
+      "name": "F4",
+      "windowsScancode": "0x3E",
+      "windowsExtended": false,
+      "macKeyCode": "0x76"
+    },
+    {
+      "hid": "0x3E",
+      "name": "F5",
+      "windowsScancode": "0x3F",
+      "windowsExtended": false,
+      "macKeyCode": "0x60"
+    },
+    {
+      "hid": "0x3F",
+      "name": "F6",
+      "windowsScancode": "0x40",
+      "windowsExtended": false,
+      "macKeyCode": "0x61"
+    },
+    {
+      "hid": "0x40",
+      "name": "F7",
+      "windowsScancode": "0x41",
+      "windowsExtended": false,
+      "macKeyCode": "0x62"
+    },
+    {
+      "hid": "0x41",
+      "name": "F8",
+      "windowsScancode": "0x42",
+      "windowsExtended": false,
+      "macKeyCode": "0x64"
+    },
+    {
+      "hid": "0x42",
+      "name": "F9",
+      "windowsScancode": "0x43",
+      "windowsExtended": false,
+      "macKeyCode": "0x65"
+    },
+    {
+      "hid": "0x43",
+      "name": "F10",
+      "windowsScancode": "0x44",
+      "windowsExtended": false,
+      "macKeyCode": "0x6D"
+    },
+    {
+      "hid": "0x44",
+      "name": "F11",
+      "windowsScancode": "0x57",
+      "windowsExtended": false,
+      "macKeyCode": "0x67"
+    },
+    {
+      "hid": "0x45",
+      "name": "F12",
+      "windowsScancode": "0x58",
+      "windowsExtended": false,
+      "macKeyCode": "0x6F"
+    },
+    {
+      "hid": "0x46",
+      "name": "PrintScreen",
+      "windowsScancode": "0x37",
+      "windowsExtended": true,
+      "macKeyCode": "0x69",
+      "note": "Mac側はF13として注入"
+    },
+    {
+      "hid": "0x47",
+      "name": "ScrollLock",
+      "windowsScancode": "0x46",
+      "windowsExtended": false,
+      "macKeyCode": "0x6B",
+      "note": "Mac側はF14として注入"
+    },
+    {
+      "hid": "0x48",
+      "name": "Pause",
+      "windowsScancode": null,
+      "windowsExtended": false,
+      "macKeyCode": "0x71",
+      "note": "WindowsはE1 1D 45の3バイト列で単一scancode表現不可。Mac側はF15として注入"
+    },
+    {
+      "hid": "0x49",
+      "name": "Insert",
+      "windowsScancode": "0x52",
+      "windowsExtended": true,
+      "macKeyCode": "0x72",
+      "note": "Mac側はHelpキーとして注入"
+    },
+    {
+      "hid": "0x4A",
+      "name": "Home",
+      "windowsScancode": "0x47",
+      "windowsExtended": true,
+      "macKeyCode": "0x73"
+    },
+    {
+      "hid": "0x4B",
+      "name": "PageUp",
+      "windowsScancode": "0x49",
+      "windowsExtended": true,
+      "macKeyCode": "0x74"
+    },
+    {
+      "hid": "0x4C",
+      "name": "Delete",
+      "windowsScancode": "0x53",
+      "windowsExtended": true,
+      "macKeyCode": "0x75"
+    },
+    {
+      "hid": "0x4D",
+      "name": "End",
+      "windowsScancode": "0x4F",
+      "windowsExtended": true,
+      "macKeyCode": "0x77"
+    },
+    {
+      "hid": "0x4E",
+      "name": "PageDown",
+      "windowsScancode": "0x51",
+      "windowsExtended": true,
+      "macKeyCode": "0x79"
+    },
+    {
+      "hid": "0x4F",
+      "name": "ArrowRight",
+      "windowsScancode": "0x4D",
+      "windowsExtended": true,
+      "macKeyCode": "0x7C"
+    },
+    {
+      "hid": "0x50",
+      "name": "ArrowLeft",
+      "windowsScancode": "0x4B",
+      "windowsExtended": true,
+      "macKeyCode": "0x7B"
+    },
+    {
+      "hid": "0x51",
+      "name": "ArrowDown",
+      "windowsScancode": "0x50",
+      "windowsExtended": true,
+      "macKeyCode": "0x7D"
+    },
+    {
+      "hid": "0x52",
+      "name": "ArrowUp",
+      "windowsScancode": "0x48",
+      "windowsExtended": true,
+      "macKeyCode": "0x7E"
+    },
+    {
+      "hid": "0x53",
+      "name": "NumLock",
+      "windowsScancode": "0x45",
+      "windowsExtended": false,
+      "macKeyCode": "0x47",
+      "note": "Mac側はKeypad Clearとして注入"
+    },
+    {
+      "hid": "0x54",
+      "name": "NumpadDivide",
+      "windowsScancode": "0x35",
+      "windowsExtended": true,
+      "macKeyCode": "0x4B"
+    },
+    {
+      "hid": "0x55",
+      "name": "NumpadMultiply",
+      "windowsScancode": "0x37",
+      "windowsExtended": false,
+      "macKeyCode": "0x43"
+    },
+    {
+      "hid": "0x56",
+      "name": "NumpadSubtract",
+      "windowsScancode": "0x4A",
+      "windowsExtended": false,
+      "macKeyCode": "0x4E"
+    },
+    {
+      "hid": "0x57",
+      "name": "NumpadAdd",
+      "windowsScancode": "0x4E",
+      "windowsExtended": false,
+      "macKeyCode": "0x45"
+    },
+    {
+      "hid": "0x58",
+      "name": "NumpadEnter",
+      "windowsScancode": "0x1C",
+      "windowsExtended": true,
+      "macKeyCode": "0x4C"
+    },
+    {
+      "hid": "0x59",
+      "name": "Numpad1",
+      "windowsScancode": "0x4F",
+      "windowsExtended": false,
+      "macKeyCode": "0x53"
+    },
+    {
+      "hid": "0x5A",
+      "name": "Numpad2",
+      "windowsScancode": "0x50",
+      "windowsExtended": false,
+      "macKeyCode": "0x54"
+    },
+    {
+      "hid": "0x5B",
+      "name": "Numpad3",
+      "windowsScancode": "0x51",
+      "windowsExtended": false,
+      "macKeyCode": "0x55"
+    },
+    {
+      "hid": "0x5C",
+      "name": "Numpad4",
+      "windowsScancode": "0x4B",
+      "windowsExtended": false,
+      "macKeyCode": "0x56"
+    },
+    {
+      "hid": "0x5D",
+      "name": "Numpad5",
+      "windowsScancode": "0x4C",
+      "windowsExtended": false,
+      "macKeyCode": "0x57"
+    },
+    {
+      "hid": "0x5E",
+      "name": "Numpad6",
+      "windowsScancode": "0x4D",
+      "windowsExtended": false,
+      "macKeyCode": "0x58"
+    },
+    {
+      "hid": "0x5F",
+      "name": "Numpad7",
+      "windowsScancode": "0x47",
+      "windowsExtended": false,
+      "macKeyCode": "0x59"
+    },
+    {
+      "hid": "0x60",
+      "name": "Numpad8",
+      "windowsScancode": "0x48",
+      "windowsExtended": false,
+      "macKeyCode": "0x5B"
+    },
+    {
+      "hid": "0x61",
+      "name": "Numpad9",
+      "windowsScancode": "0x49",
+      "windowsExtended": false,
+      "macKeyCode": "0x5C"
+    },
+    {
+      "hid": "0x62",
+      "name": "Numpad0",
+      "windowsScancode": "0x52",
+      "windowsExtended": false,
+      "macKeyCode": "0x52"
+    },
+    {
+      "hid": "0x63",
+      "name": "NumpadDecimal",
+      "windowsScancode": "0x53",
+      "windowsExtended": false,
+      "macKeyCode": "0x41"
+    },
+    {
+      "hid": "0x65",
+      "name": "Application",
+      "windowsScancode": "0x5D",
+      "windowsExtended": true,
+      "macKeyCode": null,
+      "note": "Mac側に対応キーなし。受信時は無視"
+    },
+    {
+      "hid": "0x67",
+      "name": "NumpadEqual",
+      "windowsScancode": null,
+      "windowsExtended": false,
+      "macKeyCode": "0x51",
+      "note": "US配列Windowsキーボードには通常ない"
+    },
+    {
+      "hid": "0xE0",
+      "name": "ControlLeft",
+      "windowsScancode": "0x1D",
+      "windowsExtended": false,
+      "macKeyCode": "0x3B"
+    },
+    {
+      "hid": "0xE1",
+      "name": "ShiftLeft",
+      "windowsScancode": "0x2A",
+      "windowsExtended": false,
+      "macKeyCode": "0x38"
+    },
+    {
+      "hid": "0xE2",
+      "name": "AltLeft",
+      "windowsScancode": "0x38",
+      "windowsExtended": false,
+      "macKeyCode": "0x3A",
+      "note": "Mac側はOptionとして注入"
+    },
+    {
+      "hid": "0xE3",
+      "name": "MetaLeft",
+      "windowsScancode": "0x5B",
+      "windowsExtended": true,
+      "macKeyCode": "0x37",
+      "note": "Windowsキー -> Command"
+    },
+    {
+      "hid": "0xE4",
+      "name": "ControlRight",
+      "windowsScancode": "0x1D",
+      "windowsExtended": true,
+      "macKeyCode": "0x3E"
+    },
+    {
+      "hid": "0xE5",
+      "name": "ShiftRight",
+      "windowsScancode": "0x36",
+      "windowsExtended": false,
+      "macKeyCode": "0x3C"
+    },
+    {
+      "hid": "0xE6",
+      "name": "AltRight",
+      "windowsScancode": "0x38",
+      "windowsExtended": true,
+      "macKeyCode": "0x3D",
+      "note": "Mac側は右Optionとして注入"
+    },
+    {
+      "hid": "0xE7",
+      "name": "MetaRight",
+      "windowsScancode": "0x5C",
+      "windowsExtended": true,
+      "macKeyCode": "0x36",
+      "note": "Windowsキー -> 右Command"
+    }
+  ]
+}
