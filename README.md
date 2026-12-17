@@ -41,12 +41,43 @@
 | ファイル送信 | WindowsでコピーしてMacで `Cmd+V`、またはMac画面へドラッグ＆ドロップ |
 | ファイル受信 | MacでコピーしてWindowsで `Ctrl+V` |
 
-## ビルド
+## インストール（Windows）
 
-現時点ではソースからのビルドが必要です。
+Windows クライアントはインストーラー（`DeskBridge-<バージョン>-windows-x64-setup.exe`）で
+インストールできます。.NET ランタイム同梱のため、別途ランタイムの導入は不要です。
+管理者権限も不要です（ユーザー単位で `%LocalAppData%\Programs\DeskBridge` に入ります）。
+初回起動時に Windows ファイアウォールの許可ダイアログが出たら許可してください。
+
+> **警告: インストーラーと実行ファイルはコード署名されていません。**
+> そのため初回実行時に Windows SmartScreen の警告
+> （「WindowsによってPCが保護されました」）が表示される場合があります。
+> 内容を確認したうえで「詳細情報」→「実行」を選んでください。
+> また、低レベルキーボードフックを使うため、セキュリティソフトに
+> 警告・誤検知される場合があります（キー内容の記録・保存はしません）。
+
+アンインストールは Windows の「インストールされているアプリ」から行えます
+（設定・ペアリング情報は `%LocalAppData%\DeskBridge` に残ります）。
+
+## インストール（Mac）
+
+Mac側エージェントは `.dmg`（`DeskBridge-<バージョン>-macos-arm64.dmg`）を開き、
+`DeskBridgeMac.app` を「アプリケーション」フォルダへドラッグしてインストールします。
+起動するとメニューバーに常駐します。初回はシステム設定 → プライバシーとセキュリティで
+「画面収録」と「アクセシビリティ」の許可を与えてください（許可後はアプリの再起動が必要な場合があります）。
+
+> **警告: アプリはAppleの公証（notarization）を受けていません。**
+> そのため初回起動時にGatekeeperの警告が表示される場合があります。
+> 内容を確認したうえで、アプリを右クリック →「開く」から起動してください。
+> それでも開けない場合は、システム設定 → プライバシーとセキュリティの
+> 「このまま開く」から許可してください。
+
+アンインストールは「アプリケーション」フォルダから `DeskBridgeMac.app` を削除します。
+
+## ビルド
 
 - Mac側: [mac/README.md](mac/README.md)
 - Windows側: [windows/README.md](windows/README.md)
+  （インストーラーの作成は `windows/installer/build-installer.ps1`）
 
 伝送基盤には [libdatachannel](https://github.com/paullouisageneau/libdatachannel)（WebRTC / MPL-2.0）を使っています。
 

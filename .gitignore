@@ -25,3 +25,6 @@ third_party/build/
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# 配布物（インストーラー等）
+dist/

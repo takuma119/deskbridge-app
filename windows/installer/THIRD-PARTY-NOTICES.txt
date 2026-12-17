@@ -1,0 +1,21 @@
+DeskBridge Windows クライアントには以下の第三者コンポーネントが含まれます。
+
+- libdatachannel v0.25.0 (datachannel.dll)
+  WebRTC 伝送（ICE/DTLS/SRTP/RTP/SCTP）。Mozilla Public License 2.0。
+  https://github.com/paullouisageneau/libdatachannel
+  ソースコードは上記リポジトリで入手できます。
+
+- OpenSSL (libdatachannel プリビルドに同梱)
+  TLS バックエンド。Apache License 2.0。
+  https://www.openssl.org/
+
+- .NET 8 ランタイム (自己完結型 publish として同梱)
+  MIT License。https://github.com/dotnet/runtime
+
+- Vortice.Windows 3.9.0 (Direct3D11 / MediaFoundation ラッパー)
+  MIT License。https://github.com/amerkoleci/Vortice.Windows
+
+- Concentus 2.2.2 (Opus デコーダー)
+  MIT License。https://github.com/lostromb/concentus
+
+DeskBridge 本体は MIT License です（LICENSE.txt を参照）。
