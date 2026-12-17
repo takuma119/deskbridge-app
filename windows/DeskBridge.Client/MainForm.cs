@@ -140,6 +140,14 @@ internal sealed class MainForm : Form
     {
         _autoConnectTarget = autoConnectTarget;
         Text = "DeskBridge";
+        // タスクバー/タイトルバーのアイコンはForm.Icon（ApplicationIconはexe用で効かない）
+        try
+        {
+            using var iconStream = typeof(MainForm).Assembly
+                .GetManifestResourceStream("DeskBridge.Client.DeskBridge.ico");
+            if (iconStream is not null) Icon = new Icon(iconStream);
+        }
+        catch { /* アイコン取得失敗時は既定のまま */ }
         // 背景の黒は全画面中だけ（ToggleFullscreenで切替）。
         // 常時黒にすると通常表示の設定欄の文字が見えなくなる
         Margin = Padding.Empty;

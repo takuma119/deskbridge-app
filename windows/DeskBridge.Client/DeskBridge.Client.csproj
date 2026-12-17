@@ -8,6 +8,11 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <RootNamespace>DeskBridge.Client</RootNamespace>
     <ApplicationIcon>DeskBridge.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="DeskBridge.ico" />
+  </ItemGroup>
+  <PropertyGroup>
     <!-- datachannel.dll は x64 プリビルドを使うため x64 に固定する -->
     <PlatformTarget>x64</PlatformTarget>
     <!-- Linux上のVMでもコンパイル確認できるようにする -->
