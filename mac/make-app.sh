@@ -31,9 +31,10 @@ swift build -c release
 BIN_PATH="$(swift build -c release --show-bin-path)/DeskBridgeMac"
 
 rm -rf "$APP_DIR"
-mkdir -p "$APP_DIR/Contents/MacOS" "$FRAMEWORKS_DIR"
+mkdir -p "$APP_DIR/Contents/MacOS" "$APP_DIR/Contents/Resources" "$FRAMEWORKS_DIR"
 cp "$BIN_PATH" "$APP_DIR/Contents/MacOS/DeskBridgeMac"
 cp AppBundle/Info.plist "$APP_DIR/Contents/Info.plist"
+cp AppBundle/DeskBridge.icns "$APP_DIR/Contents/Resources/DeskBridge.icns"
 
 # --- libdatachannel + OpenSSL 同梱 ---
 # libdatachannel.dylib はシンボリックリンク (実体 libdatachannel.0.dylib)。

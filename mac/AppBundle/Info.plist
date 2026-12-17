@@ -13,6 +13,8 @@
 	<string>DeskBridgeMac</string>
 	<key>CFBundleDisplayName</key>
 	<string>DeskBridge</string>
+	<key>CFBundleIconFile</key>
+	<string>DeskBridge</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
