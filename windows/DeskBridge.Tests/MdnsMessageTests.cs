@@ -96,7 +96,7 @@ public class MdnsMessageTests
         // A: mymac.local -> 192.168.1.50
         w.Pointer(hostNameOffset);
         w.RecordHeader(type: 1, rdLength: 4);
-        w.Bytes(new byte[] { 10, 154, 88, 50 });
+        w.Bytes(new byte[] { 192, 168, 1, 50 });
 
         return w.ToArray();
     }
